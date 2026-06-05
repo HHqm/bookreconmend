@@ -37,7 +37,7 @@ pip install -r requirements.txt
 
 ```env
 # Coze API 配置（已配置中国区）
-COZE_API_TOKEN=pat_O6PzylKipOXn6b3GY7k1gwiaw6wXYHsMtc8LR1potmPcl1A5BZHcW8e1MdGrhcxI
+COZE_API_TOKEN=
 COZE_API_BASE_URL=https://api.coze.cn/open_api/v2
 COZE_BOT_ROLEPLAY=7574345581876133914
 
@@ -498,6 +498,6 @@ MIT License - 详见 [LICENSE](LICENSE) 文件
 
 **当前版本**: v1.0.0  
 **最后更新**: 2025-12-20  
-**维护者**: @junbaoyang
+**维护者**: @hqm
 
 如有问题，请查看 [项目启动指南.md](项目启动指南.md) 获取详细说明。
